@@ -1,0 +1,3 @@
+torch>=2.2
+numpy>=1.26
+regex  # optional: better BPE pre-tokenization (needed for Bangla and other non-Latin scripts)
